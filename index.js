@@ -52,7 +52,7 @@ client.distube = new DisTube(client, {  // DisTube client constructor
     // Change these on your risk! more info https://distube.js.org/#/docs/DisTube/stable/typedef/DisTubeOptions
 
     emitNewSongOnly: false,                 // Whether or not emitting DisTube#event:playSong event when looping a song or next song is the same as the previous one
-    leaveOnEmpty: false,                    // Whether or not leaving voice channel if the voice channel is empty after DisTubeOptions.emptyCooldown seconds.
+    leaveOnEmpty: true,                    // Whether or not leaving voice channel if the voice channel is empty after DisTubeOptions.emptyCooldown seconds.
     leaveOnFinish: false,                   // Whether or not leaving voice channel when the queue ends.
     leaveOnStop: true,                      // Whether or not leaving voice channel after using DisTube#stop function.
     savePreviousSongs: true,                // Whether or not saving the previous songs of the queue and enable DisTube#previous method
