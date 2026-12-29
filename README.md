@@ -27,7 +27,7 @@ A pure Rust Discord music bot using `poise`, `serenity`, `songbird` (with DAVE E
 
 1. Clone this repository and enter the folder:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/shimotsukimerin/Music-Discord-Bot
    cd Music-Discord-Bot
    ```
 2. Copy the example configuration file:
