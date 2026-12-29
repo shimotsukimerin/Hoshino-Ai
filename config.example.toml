@@ -1,0 +1,16 @@
+[discord]
+token = "YOUR_DISCORD_BOT_TOKEN"
+prefix = "!"
+main_color = "#5865F2"
+error_color = "#ED4245"
+
+[player]
+default_volume = 50
+leave_on_empty = true
+empty_leave_seconds = 60
+leave_on_stop = true
+leave_on_finish = false
+# Path or executable name in PATH
+yt_dlp_path = "yt-dlp"
+ffmpeg_path = "ffmpeg"
+yt_dlp_js_runtime = "deno"

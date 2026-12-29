@@ -1,0 +1,28 @@
+[package]
+name = "music-discord-bot"
+version = "0.1.0"
+edition = "2021"
+description = "Pure Rust Discord Music Bot using Poise, Serenity, Songbird, yt-dlp, and FFmpeg"
+
+[dependencies]
+anyhow = "1"
+async-trait = "0.1"
+chrono = "0.4"
+dashmap = "6"
+poise = "0.6"
+rand = "0.8"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+songbird = { version = "0.6", features = ["serenity", "rustls", "driver", "gateway"] }
+symphonia = { version = "0.5", features = ["pcm"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal", "process", "sync", "time"] }
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Optimize all dependencies (Opus, Symphonia, DAVE crypto) even in `cargo run` dev mode
+# so audio decoding & DAVE E2EE have zero lag and Windows MSVC CRT links cleanly.
+[profile.dev.package."*"]
+opt-level = 2
+debug-assertions = false
